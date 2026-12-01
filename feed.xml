@@ -18,6 +18,18 @@
     </image>
     <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
     <item>
+      <title>Ep. 1339 – Un nuovo processo per Alberto Stasi e le altre storie di oggi</title>
+      <link>https://www.ilpost.it/podcasts/morning/ep-1339-un-nuovo-processo-per-alberto-stasi-e-le-altre-storie-di-oggi</link>
+      <guid isPermaLink="false">ilpost-morning-3747029</guid>
+      <pubDate>Tue, 01 Dec 2026 08:08:05 +0100</pubDate>
+      <description>Oggi su Morning: la procura generale di Milano ha chiesto la revisione del processo per Alberto Stasi, condannato in via definitiva per l’omicidio di Chiara Poggi; dopo la sconfitta alle elezioni il primo ministro spagnolo Sánchez si è dimesso da segretario del Partito Socialista; un’altra nave russa è scomparsa nel Mediterraneo, anche il Consiglio supremo di difesa presieduto da Mattarella esprime «preoccupazione e allarme» per l’allargamento del conflitto tra Russia e Ucraina; i ricercatori precari si sono accampati davanti alla sede del CNR per protestare contro i contratti in scadenza che non saranno rinnovati</description>
+      <itunes:summary>Oggi su Morning: la procura generale di Milano ha chiesto la revisione del processo per Alberto Stasi, condannato in via definitiva per l’omicidio di Chiara Poggi; dopo la sconfitta alle elezioni il primo ministro spagnolo Sánchez si è dimesso da segretario del Partito Socialista; un’altra nave russa è scomparsa nel Mediterraneo, anche il Consiglio supremo di difesa presieduto da Mattarella esprime «preoccupazione e allarme» per l’allargamento del conflitto tra Russia e Ucraina; i ricercatori precari si sono accampati davanti alla sede del CNR per protestare contro i contratti in scadenza che non saranno rinnovati</itunes:summary>
+      <itunes:author>Nicola Ghittoni</itunes:author>
+      <itunes:duration>23:05</itunes:duration>
+      <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/12/01/1796108880-1dicembremorning_mixdown.mp3" length="33298760" type="audio/mpeg" />
+      <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
+    </item>
+    <item>
       <title>Ep. 1338 – La Spagna va a destra e le altre storie di oggi</title>
       <link>https://www.ilpost.it/podcasts/morning/ep-1338-la-spagna-va-a-destra-e-le-altre-storie-di-oggi</link>
       <guid isPermaLink="false">ilpost-morning-3746080</guid>
@@ -1327,18 +1339,6 @@ Ne parleremo in due dirette video sul Post e sul canale YouTube di Da Costa a Co
       <itunes:author>Nicola Ghittoni</itunes:author>
       <itunes:duration>25:29</itunes:duration>
       <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/07/24/1784873350-24lugliomorning_mixdown.mp3" length="36736266" type="audio/mpeg" />
-      <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
-    </item>
-    <item>
-      <title>Ep. 1256 – Non esistono intelligenze artificiali ribelli e le altre storie di oggi</title>
-      <link>https://www.ilpost.it/podcasts/morning/ep-1256-non-esistono-intelligenze-artificiali-ribelli-e-le-altre-storie-di-oggi</link>
-      <guid isPermaLink="false">ilpost-morning-3639647</guid>
-      <pubDate>Thu, 23 Jul 2026 08:21:05 +0200</pubDate>
-      <description>Oggi su Morning: le indagini sulla morte di Abderrahim Fakir evidenziano la necessità di protocolli operativi chiari e di una maggiore formazione di agenti e soccorritori; l’accordo sul nucleare tra Stati Uniti e Arabia Saudita rischia di complicare ancora di più le relazioni con Israele e la guerra contro l’Iran; il caso del chatbot di Open AI che ha lanciato un attacco hacker contro un’altra piattaforma è anche un test interessante su come i giornali raccontano le vicende legate alle intelligenze artificiali</description>
-      <itunes:summary>Oggi su Morning: le indagini sulla morte di Abderrahim Fakir evidenziano la necessità di protocolli operativi chiari e di una maggiore formazione di agenti e soccorritori; l’accordo sul nucleare tra Stati Uniti e Arabia Saudita rischia di complicare ancora di più le relazioni con Israele e la guerra contro l’Iran; il caso del chatbot di Open AI che ha lanciato un attacco hacker contro un’altra piattaforma è anche un test interessante su come i giornali raccontano le vicende legate alle intelligenze artificiali</itunes:summary>
-      <itunes:author>Nicola Ghittoni</itunes:author>
-      <itunes:duration>29:09</itunes:duration>
-      <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/07/23/1784789776-OKOk23lugliomorning_mixdown.mp3" length="42016319" type="audio/mpeg" />
       <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
     </item>
   </channel>
