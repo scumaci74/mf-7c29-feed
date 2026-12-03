@@ -18,6 +18,18 @@
     </image>
     <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
     <item>
+      <title>Ep. 1341 – Il silenzio (assenso) è d’oro e le altre storie di oggi</title>
+      <link>https://www.ilpost.it/podcasts/morning/ep-1341-il-silenzio-assenso-e-doro-e-le-altre-storie-di-oggi</link>
+      <guid isPermaLink="false">ilpost-morning-3748902</guid>
+      <pubDate>Thu, 03 Dec 2026 08:09:24 +0100</pubDate>
+      <description>Oggi su Morning: la maggioranza di governo ha trovato l’intesa per inserire in manovra un nuovo condono; ancora una volta Nordio ha detto che secondo lui il sovraffollamento limita i suicidi nelle carceri; la Russia è tornata ad attaccare le città ucraine in pieno giorno, un drone è esploso vicino al Teatro dell’Opera di Kyiv; sono 20mila le tende allagate dopo le nuovi forti piogge sulla Striscia di Gaza; più che le classifiche dei migliori licei dovrebbero interessarci le statistiche sulle competenze di chi si diploma</description>
+      <itunes:summary>Oggi su Morning: la maggioranza di governo ha trovato l’intesa per inserire in manovra un nuovo condono; ancora una volta Nordio ha detto che secondo lui il sovraffollamento limita i suicidi nelle carceri; la Russia è tornata ad attaccare le città ucraine in pieno giorno, un drone è esploso vicino al Teatro dell’Opera di Kyiv; sono 20mila le tende allagate dopo le nuovi forti piogge sulla Striscia di Gaza; più che le classifiche dei migliori licei dovrebbero interessarci le statistiche sulle competenze di chi si diploma</itunes:summary>
+      <itunes:author>Nicola Ghittoni</itunes:author>
+      <itunes:duration>24:32</itunes:duration>
+      <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/12/03/1796281758-3dicembremorning_mixdown.mp3" length="35380197" type="audio/mpeg" />
+      <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
+    </item>
+    <item>
       <title>Ep. 1340 – Gli attacchi alle chiese ci fanno più impressione e le altre storie di oggi</title>
       <link>https://www.ilpost.it/podcasts/morning/ep-1340-gli-attacchi-alle-chiese-ci-fanno-piu-impressione-e-le-altre-storie-di-oggi</link>
       <guid isPermaLink="false">ilpost-morning-3747984</guid>
@@ -1324,22 +1336,6 @@ Ne parleremo in due dirette video sul Post e sul canale YouTube di Da Costa a Co
       <itunes:duration>29:21</itunes:duration>
       <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/07/27/1785133159-27lugliomorning_mixdown.mp3" length="42321663" type="audio/mpeg" />
       <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
-    </item>
-    <item>
-      <title>Morning Weekend – Cicogne che finiranno nei nostri portafogli, e altre storie</title>
-      <link>https://www.ilpost.it/podcasts/morning/morning-weekend-cicogne-che-finiranno-nei-nostri-portafogli-e-altre-storie</link>
-      <guid isPermaLink="false">ilpost-morning-3641075</guid>
-      <pubDate>Sat, 25 Jul 2026 08:00:57 +0200</pubDate>
-      <description>– Gli inclusivi festeggiamenti per la vittoria della Spagna ai Mondiali (Suddeutsche Zeitung)
-
-– Come si usa l’AI dentro a un grande giornale europeo (El País)</description>
-      <itunes:summary>– Gli inclusivi festeggiamenti per la vittoria della Spagna ai Mondiali (Suddeutsche Zeitung)
-
-– Come si usa l’AI dentro a un grande giornale europeo (El País)</itunes:summary>
-      <itunes:author>Luca Misculin</itunes:author>
-      <itunes:duration>22:29</itunes:duration>
-      <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/07/24/1784907824-m_w_260725_v3_-14lufs.mp3" length="32382482" type="audio/mpeg" />
-      <itunes:image href="https://static-prod.cdnilpost.com/wp-content/uploads/2023/07/14/1689376026-1686345845-MW-500x500-1.jpeg" />
     </item>
   </channel>
 </rss>
