@@ -18,12 +18,48 @@
     </image>
     <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
     <item>
-      <title>Ep. 1342 – L’urgenza di cambiare le serrature e le altre storie di oggi</title>
+      <title>Morning Weekend – Un piccolo quiz sulla vostra percezione, e altre storie</title>
+      <link>http://www.ilpost.it/podcasts/morning/morning-weekend-un-piccolo-quiz-sulla-vostra-percezione-e-altre-storie</link>
+      <guid isPermaLink="false">ilpost-morning-3750597</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:23 +0100</pubDate>
+      <description>A Natale, regala l’abbonamento al Post: un anno con tutti i podcast, con tutte le newsletter e molti altri vantaggi. E arriva il giorno e all’ora che scegli tu. Regala il Post
+
+– Di cosa discuteranno Vox e il Partito Popolare spagnolo (El País)
+
+– Vox potrà davvero fare la remigrazione? (El Orden Mundial)
+
+– Che succede ora in Catalogna? (La Vanguardia)
+
+– Lo “Spotify Wrapped” dei gusti degli europei (European Correspondent)
+
+– Il paesino portoghese abitato da una sola persona (New York Times)</description>
+      <itunes:summary>A Natale, regala l’abbonamento al Post: un anno con tutti i podcast, con tutte le newsletter e molti altri vantaggi. E arriva il giorno e all’ora che scegli tu. Regala il Post
+
+– Di cosa discuteranno Vox e il Partito Popolare spagnolo (El País)
+
+– Vox potrà davvero fare la remigrazione? (El Orden Mundial)
+
+– Che succede ora in Catalogna? (La Vanguardia)
+
+– Lo “Spotify Wrapped” dei gusti degli europei (European Correspondent)
+
+– Il paesino portoghese abitato da una sola persona (New York Times)</itunes:summary>
+      <itunes:author>Luca Misculin</itunes:author>
+      <itunes:duration>23:43</itunes:duration>
+      <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/12/04/1796405521-m_w_261205_v2_-14lufs.mp3" length="34148428" type="audio/mpeg" />
+      <itunes:image href="https://static-prod.cdnilpost.com/wp-content/uploads/2026/10/24/1792833555-MW-500x500-1.jpg" />
+    </item>
+    <item>
+      <title>Ep. 1342 – L’importanza dei numeri primi e le altre storie di oggi</title>
       <link>https://www.ilpost.it/podcasts/morning/ep-1342-lurgenza-di-cambiare-le-serrature-e-le-altre-storie-di-oggi</link>
       <guid isPermaLink="false">ilpost-morning-3749851</guid>
       <pubDate>Fri, 04 Dec 2026 08:18:42 +0100</pubDate>
-      <description>Oggi su Morning: le più importanti aziende tecnologiche del mondo hanno detto che cambieranno in tempi brevi i sistemi di crittografia online perché le intelligenze artificiali sembrano sempre più in grado di violare gli scambi di dati protetti; per dodici giorni di fila a novembre la temperatura della Terra ha superato la soglia dei 2 gradi centigradi prevista dall’accordo di Parigi, è la più lunga sequenza di surriscaldamento mai registrata; da oggi il Servizio sanitario nazionale fornirà gratuitamente il Daraxsonrasib, un farmaco contro il tumore del pancreas metastatico</description>
-      <itunes:summary>Oggi su Morning: le più importanti aziende tecnologiche del mondo hanno detto che cambieranno in tempi brevi i sistemi di crittografia online perché le intelligenze artificiali sembrano sempre più in grado di violare gli scambi di dati protetti; per dodici giorni di fila a novembre la temperatura della Terra ha superato la soglia dei 2 gradi centigradi prevista dall’accordo di Parigi, è la più lunga sequenza di surriscaldamento mai registrata; da oggi il Servizio sanitario nazionale fornirà gratuitamente il Daraxsonrasib, un farmaco contro il tumore del pancreas metastatico</itunes:summary>
+      <description>A Natale, regala l’abbonamento al Post: un anno con tutti i podcast, con tutte le newsletter e molti altri vantaggi. E arriva il giorno e all’ora che scegli tu. Regala il Post
+
+Oggi su Morning: le più importanti aziende tecnologiche del mondo hanno detto che cambieranno in tempi brevi i sistemi di crittografia online perché le intelligenze artificiali sembrano sempre più in grado di violare gli scambi di dati protetti; a novembre c’è stata la più lunga sequenza mai registrata di surriscaldamento della Terra oltre la soglia prevista dall’Accordo di Parigi; da oggi il Servizio sanitario nazionale fornirà gratuitamente il daraxonrasib, un farmaco contro il tumore del pancreas metastatico</description>
+      <itunes:summary>A Natale, regala l’abbonamento al Post: un anno con tutti i podcast, con tutte le newsletter e molti altri vantaggi. E arriva il giorno e all’ora che scegli tu. Regala il Post
+
+Oggi su Morning: le più importanti aziende tecnologiche del mondo hanno detto che cambieranno in tempi brevi i sistemi di crittografia online perché le intelligenze artificiali sembrano sempre più in grado di violare gli scambi di dati protetti; a novembre c’è stata la più lunga sequenza mai registrata di surriscaldamento della Terra oltre la soglia prevista dall’Accordo di Parigi; da oggi il Servizio sanitario nazionale fornirà gratuitamente il daraxonrasib, un farmaco contro il tumore del pancreas metastatico</itunes:summary>
       <itunes:author>Nicola Ghittoni</itunes:author>
       <itunes:duration>25:44</itunes:duration>
       <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/12/04/1796370941-4dicembremorning_mixdown.mp3" length="37097093" type="audio/mpeg" />
@@ -1323,18 +1359,6 @@ Ne parleremo in due dirette video sul Post e sul canale YouTube di Da Costa a Co
       <itunes:author>Nicola Ghittoni</itunes:author>
       <itunes:duration>27:33</itunes:duration>
       <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/07/29/1785304726-29lugliomorning_mixdown.mp3" length="39716106" type="audio/mpeg" />
-      <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
-    </item>
-    <item>
-      <title>Ep. 1259 – Un tempo da incendi e le altre storie di oggi</title>
-      <link>https://www.ilpost.it/podcasts/morning/ep-1259-un-tempo-da-incendi-e-le-altre-storie-di-oggi</link>
-      <guid isPermaLink="false">ilpost-morning-3642991</guid>
-      <pubDate>Tue, 28 Jul 2026 08:03:47 +0200</pubDate>
-      <description>Oggi su Morning: il governo ha ripristinato lo sconto delle accise sul gasolio, bocciata la proposta di finanziarlo con un aumento del prezzo delle sigarette; la Corte d’appello di Milano ha disposto la chiusura dell’area a caldo dell’acciaieria ex Ilva di Taranto entro 90 giorni; il cambiamento climatico sta modificando la natura, la geografia e il calendario degli incendi in Europa; una lettera di 600 ex diplomatici e militari israeliani chiede agli Stati Uniti di intervenire per mettere fine alle violenze dei coloni in Cisgiordania, alla vigilia dell’incontro a Washington tra Trump e Netanyahu; la Federcalcio ha bocciato la candidatura di Pirlo ad allenatore della Nazionale e il direttore tecnico Maldini ha annunciato le dimissioni</description>
-      <itunes:summary>Oggi su Morning: il governo ha ripristinato lo sconto delle accise sul gasolio, bocciata la proposta di finanziarlo con un aumento del prezzo delle sigarette; la Corte d’appello di Milano ha disposto la chiusura dell’area a caldo dell’acciaieria ex Ilva di Taranto entro 90 giorni; il cambiamento climatico sta modificando la natura, la geografia e il calendario degli incendi in Europa; una lettera di 600 ex diplomatici e militari israeliani chiede agli Stati Uniti di intervenire per mettere fine alle violenze dei coloni in Cisgiordania, alla vigilia dell’incontro a Washington tra Trump e Netanyahu; la Federcalcio ha bocciato la candidatura di Pirlo ad allenatore della Nazionale e il direttore tecnico Maldini ha annunciato le dimissioni</itunes:summary>
-      <itunes:author>Nicola Ghittoni</itunes:author>
-      <itunes:duration>25:06</itunes:duration>
-      <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/07/28/1785218620-28lugliomorning_mixdown.mp3" length="36182679" type="audio/mpeg" />
       <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
     </item>
   </channel>
