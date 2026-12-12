@@ -18,8 +18,32 @@
     </image>
     <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
     <item>
+      <title>Morning Weekend – Un albero di Natale molto speciale, e altre storie</title>
+      <link>https://www.ilpost.it/podcasts/morning/morning-weekend-un-albero-di-natale-molto-speciale-e-altre-storie</link>
+      <guid isPermaLink="false">ilpost-morning-3755380</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:15 +0100</pubDate>
+      <description>A Natale, regala l’abbonamento al Post: un anno con tutti i podcast, con tutte le newsletter e molti altri vantaggi. E arriva il giorno e all’ora che scegli tu. Regala il Post
+
+– Come fanno le città tedesche a proteggere i loro mercatini di Natale (Süddeutsche Zeitung)
+
+– Non dovremmo imitare Trump, sull’immigrazione (El País)
+
+– La storia speciale dell’albero di Natale di Trafalgar Square (Guardian)</description>
+      <itunes:summary>A Natale, regala l’abbonamento al Post: un anno con tutti i podcast, con tutte le newsletter e molti altri vantaggi. E arriva il giorno e all’ora che scegli tu. Regala il Post
+
+– Come fanno le città tedesche a proteggere i loro mercatini di Natale (Süddeutsche Zeitung)
+
+– Non dovremmo imitare Trump, sull’immigrazione (El País)
+
+– La storia speciale dell’albero di Natale di Trafalgar Square (Guardian)</itunes:summary>
+      <itunes:author>Luca Misculin</itunes:author>
+      <itunes:duration>28:30</itunes:duration>
+      <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/12/11/1797011222-m_w_261212_v3_-14LUFS.mp3" length="27360861" type="audio/mpeg" />
+      <itunes:image href="https://static-prod.cdnilpost.com/wp-content/uploads/2026/10/24/1792833555-MW-500x500-1.jpg" />
+    </item>
+    <item>
       <title>Ep. 1346 – Il teatro delle divisioni sull’Ucraina e le altre storie di oggi</title>
-      <link>https://www.ilpost.it/podcasts/morning/ep-1346-il-teatro-delle-divisioni-sullucraina-e-le-altre-storie-di-oggi</link>
+      <link>http://www.ilpost.it/podcasts/morning/ep-1346-il-teatro-delle-divisioni-sullucraina-e-le-altre-storie-di-oggi</link>
       <guid isPermaLink="false">ilpost-morning-3754572</guid>
       <pubDate>Fri, 11 Dec 2026 08:09:55 +0100</pubDate>
       <description>Oggi su Morning: nel parlamento italiano vanno in scena le differenze nelle coalizioni di maggioranza e opposizione sul sostegno all’Ucraina, mentre Putin fa sapere che non ha alcuna intenzione di negoziare; Eisenkot è il nuovo primo ministro di Israele, la fiducia per un governo di minoranza è arrivata anche grazie ai partiti arabi; un 21enne ha confessato di aver ucciso Riccardo Argint, il 16enne accoltellato in un giardino pubblico a Milano; è stato trovato un accordo politico per iniziare la sperimentazione dell’euro digitale
@@ -1359,18 +1383,6 @@ Ne parleremo in due dirette video sul Post e sul canale YouTube di Da Costa a Co
       <itunes:author>Nicola Ghittoni</itunes:author>
       <itunes:duration>26:44</itunes:duration>
       <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/08/18/1787032508-18agostomorning_mixdown.mp3" length="38555642" type="audio/mpeg" />
-      <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
-    </item>
-    <item>
-      <title>Ep. 1263 – Un paese di ordinarie emergenze e le altre storie di oggi</title>
-      <link>https://www.ilpost.it/podcasts/morning/ep-1263-un-paese-di-ordinarie-emergenze-e-le-altre-storie-di-oggi</link>
-      <guid isPermaLink="false">ilpost-morning-3657278</guid>
-      <pubDate>Mon, 17 Aug 2026 08:26:47 +0200</pubDate>
-      <description>Oggi su Morning: scadono i termini della tregua tra Stati Uniti e Iran senza alcuna intesa sullo stretto di Hormuz, il nucleare e le sanzioni; la mancata nuova ondata di arrivi di persone migranti a Ferragosto a Ceuta è un messaggio del governo del Marocco a quello spagnolo; a cinque anni dal ritorno al potere dei talebani le donne afghane portano avanti la loro resistenza al regime con piccoli gesti e grande coraggio; negli ultimi cinque anni in Italia si sono moltiplicati i commissari straordinari e le emergenze sono diventate ordinaria amministrazione; è stato rubato un capolavoro di Antonello da Messina che aveva resistito al terremoto del 1908; l’Italia si conferma un’eccellenza nel nuoto, torna a essere molto forte nell’atletica e si scopre competitiva in un nuovo sport che debutterà alle prossime Olimpiadi</description>
-      <itunes:summary>Oggi su Morning: scadono i termini della tregua tra Stati Uniti e Iran senza alcuna intesa sullo stretto di Hormuz, il nucleare e le sanzioni; la mancata nuova ondata di arrivi di persone migranti a Ferragosto a Ceuta è un messaggio del governo del Marocco a quello spagnolo; a cinque anni dal ritorno al potere dei talebani le donne afghane portano avanti la loro resistenza al regime con piccoli gesti e grande coraggio; negli ultimi cinque anni in Italia si sono moltiplicati i commissari straordinari e le emergenze sono diventate ordinaria amministrazione; è stato rubato un capolavoro di Antonello da Messina che aveva resistito al terremoto del 1908; l’Italia si conferma un’eccellenza nel nuoto, torna a essere molto forte nell’atletica e si scopre competitiva in un nuovo sport che debutterà alle prossime Olimpiadi</itunes:summary>
-      <itunes:author>Nicola Ghittoni</itunes:author>
-      <itunes:duration>27:28</itunes:duration>
-      <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/08/17/1786950210-OKOk17agostomorning_mixdown.mp3" length="39611133" type="audio/mpeg" />
       <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
     </item>
   </channel>
