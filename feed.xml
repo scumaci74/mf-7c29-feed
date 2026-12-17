@@ -18,8 +18,24 @@
     </image>
     <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
     <item>
+      <title>Ep. 1350 – La caccia all’eufemismo e le altre storie di oggi</title>
+      <link>https://www.ilpost.it/podcasts/morning/ep-1350-la-caccia-alleufemismo-e-le-altre-storie-di-oggi</link>
+      <guid isPermaLink="false">ilpost-morning-3759426</guid>
+      <pubDate>Thu, 17 Dec 2026 08:01:27 +0100</pubDate>
+      <description>Oggi su Morning: anche il centrodestra ha un problema con l’Ucraina, Salvini ha chiesto di non mandare più armi almeno fino alle prossime elezioni; un colpo di artiglieria israeliano ha ucciso quattro peacekeeper dell’ONU in Siria; un agente della Border Patrol è stato incriminato in Minnesota per l’uccisione dell’infermiere Alex Pretti; la solidarietà alla coppia rapinata e sequestrata in casa a Milano sta cedendo il passo all’irritazione dopo le ultime uscite social delle vittime; un modo poco elegante per rimediare a un “buco” giornalistico
+
+A Natale, regala l’abbonamento al Post: un anno con tutti i podcast, con tutte le newsletter e molti altri vantaggi. E arriva il giorno e all’ora che scegli tu. Regala il Post</description>
+      <itunes:summary>Oggi su Morning: anche il centrodestra ha un problema con l’Ucraina, Salvini ha chiesto di non mandare più armi almeno fino alle prossime elezioni; un colpo di artiglieria israeliano ha ucciso quattro peacekeeper dell’ONU in Siria; un agente della Border Patrol è stato incriminato in Minnesota per l’uccisione dell’infermiere Alex Pretti; la solidarietà alla coppia rapinata e sequestrata in casa a Milano sta cedendo il passo all’irritazione dopo le ultime uscite social delle vittime; un modo poco elegante per rimediare a un “buco” giornalistico
+
+A Natale, regala l’abbonamento al Post: un anno con tutti i podcast, con tutte le newsletter e molti altri vantaggi. E arriva il giorno e all’ora che scegli tu. Regala il Post</itunes:summary>
+      <itunes:author>Nicola Ghittoni</itunes:author>
+      <itunes:duration>26:27</itunes:duration>
+      <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/12/17/1797492091-Ok17dicembremorning_mixdown.mp3" length="38144233" type="audio/mpeg" />
+      <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
+    </item>
+    <item>
       <title>Ep. 1349 – Ballare il tango sotto le bombe e le altre storie di oggi</title>
-      <link>https://www.ilpost.it/podcasts/morning/ep-1349-ballare-il-tango-e-le-altre-storie-di-oggi</link>
+      <link>http://www.ilpost.it/podcasts/morning/ep-1349-ballare-il-tango-e-le-altre-storie-di-oggi</link>
       <guid isPermaLink="false">ilpost-morning-3758454</guid>
       <pubDate>Wed, 16 Dec 2026 08:09:24 +0100</pubDate>
       <description>Oggi su Morning: l’Ucraina è rimasta fuori dalla dichiarazione finale del G20; missili balistici russi hanno causato almeno 7 morti in un attacco a Kyiv mentre è in corso il più ampio scambio di prigionieri dall’inizio dell’invasione; la Libia orientale ha ricevuto tre navi militari che montano armamenti prodotti in Italia nonostante l’embargo dell’ONU; dal 1° gennaio aumenterà il prezzo di molti musei italiani; è arrivato il “Dunesday”, il giorno in cui escono al cinema i nuovi episodi delle saghe di Dune e degli Avengers
@@ -1384,18 +1400,6 @@ Ne parleremo in due dirette video sul Post e sul canale YouTube di Da Costa a Co
       <itunes:duration>25:56</itunes:duration>
       <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/08/21/1787344308-m_w_260823_v2_-14lufs.mp3" length="37335394" type="audio/mpeg" />
       <itunes:image href="https://static-prod.cdnilpost.com/wp-content/uploads/2023/07/14/1689376026-1686345845-MW-500x500-1.jpeg" />
-    </item>
-    <item>
-      <title>Ep. 1267 – La scelta di guidare ubriachi e le altre storie di oggi</title>
-      <link>https://www.ilpost.it/podcasts/morning/ep-1267-la-scelta-di-guidare-ubriachi-e-le-altre-storie-di-oggi</link>
-      <guid isPermaLink="false">ilpost-morning-3660273</guid>
-      <pubDate>Fri, 21 Aug 2026 08:07:49 +0200</pubDate>
-      <description>Oggi su Morning: anche Svezia e Finlandia annunciano l’espulsione di richiedenti asilo verso l’Italia; a Palermo una bambina di 4 anni è morta per una sospetta difterite, i genitori avevano rifiutato di vaccinarla; in Russia sono tornate le code ai distributori di carburante e il governo è costretto a importare petrolio; in Italia il prezzo della benzina verde ha superato i due euro al litro; dopo quattro mesi di inattività Carlos Alcaraz ha annunciato il suo ritorno in campo agli US Open</description>
-      <itunes:summary>Oggi su Morning: anche Svezia e Finlandia annunciano l’espulsione di richiedenti asilo verso l’Italia; a Palermo una bambina di 4 anni è morta per una sospetta difterite, i genitori avevano rifiutato di vaccinarla; in Russia sono tornate le code ai distributori di carburante e il governo è costretto a importare petrolio; in Italia il prezzo della benzina verde ha superato i due euro al litro; dopo quattro mesi di inattività Carlos Alcaraz ha annunciato il suo ritorno in campo agli US Open</itunes:summary>
-      <itunes:author>Nicola Ghittoni</itunes:author>
-      <itunes:duration>30:09</itunes:duration>
-      <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/08/21/1787294496-Ok21agostomorning_mixdown.mp3" length="43461301" type="audio/mpeg" />
-      <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
     </item>
   </channel>
 </rss>
