@@ -18,8 +18,24 @@
     </image>
     <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
     <item>
+      <title>Ep. 1351 – Il reddito di restanza e le altre storie di oggi</title>
+      <link>http://www.ilpost.it/podcasts/morning/ep-1351-il-reddito-di-restanza-e-le-altre-storie-di-oggi</link>
+      <guid isPermaLink="false">ilpost-morning-3760627</guid>
+      <pubDate>Fri, 18 Dec 2026 08:17:07 +0100</pubDate>
+      <description>Oggi su Morning: il veto di Trump sugli “Epstein files” è stato ribaltato dal Congresso; il governo israeliano ha approvato oltre 3mila nuove case nelle colonie in Cisgiordania; l’Unione Europea ha multato TikTok per la dipendenza indotta dallo scroll infinito e dalla riproduzione automatica dei video; c’è un emendamento alla manovra che rischia di costare molto alle famiglie delle persone ricoverate nelle RSA; la Regione Sicilia ha approvato un reddito da 500 euro al mese per convincere i giovani a restare nell’isola
+
+A Natale, regala l’abbonamento al Post: un anno con tutti i podcast, con tutte le newsletter e molti altri vantaggi. E arriva il giorno e all’ora che scegli tu. Regala il Post</description>
+      <itunes:summary>Oggi su Morning: il veto di Trump sugli “Epstein files” è stato ribaltato dal Congresso; il governo israeliano ha approvato oltre 3mila nuove case nelle colonie in Cisgiordania; l’Unione Europea ha multato TikTok per la dipendenza indotta dallo scroll infinito e dalla riproduzione automatica dei video; c’è un emendamento alla manovra che rischia di costare molto alle famiglie delle persone ricoverate nelle RSA; la Regione Sicilia ha approvato un reddito da 500 euro al mese per convincere i giovani a restare nell’isola
+
+A Natale, regala l’abbonamento al Post: un anno con tutti i podcast, con tutte le newsletter e molti altri vantaggi. E arriva il giorno e all’ora che scegli tu. Regala il Post</itunes:summary>
+      <itunes:author>Nicola Ghittoni</itunes:author>
+      <itunes:duration>26:12</itunes:duration>
+      <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/12/18/1797578219-18dicembremorning_mixdown.mp3" length="37782627" type="audio/mpeg" />
+      <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
+    </item>
+    <item>
       <title>Ep. 1350 – La caccia all’eufemismo e le altre storie di oggi</title>
-      <link>https://www.ilpost.it/podcasts/morning/ep-1350-la-caccia-alleufemismo-e-le-altre-storie-di-oggi</link>
+      <link>http://www.ilpost.it/podcasts/morning/ep-1350-la-caccia-alleufemismo-e-le-altre-storie-di-oggi</link>
       <guid isPermaLink="false">ilpost-morning-3759426</guid>
       <pubDate>Thu, 17 Dec 2026 08:01:27 +0100</pubDate>
       <description>Oggi su Morning: anche il centrodestra ha un problema con l’Ucraina, Salvini ha chiesto di non mandare più armi almeno fino alle prossime elezioni; un colpo di artiglieria israeliano ha ucciso quattro peacekeeper dell’ONU in Siria; un agente della Border Patrol è stato incriminato in Minnesota per l’uccisione dell’infermiere Alex Pretti; la solidarietà alla coppia rapinata e sequestrata in casa a Milano sta cedendo il passo all’irritazione dopo le ultime uscite social delle vittime; un modo poco elegante per rimediare a un “buco” giornalistico
@@ -1380,26 +1396,6 @@ Ne parleremo in due dirette video sul Post e sul canale YouTube di Da Costa a Co
       <itunes:duration>27:42</itunes:duration>
       <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/08/24/1787553330-24agostomorning_mixdown.mp3" length="39924876" type="audio/mpeg" />
       <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
-    </item>
-    <item>
-      <title>Morning Weekend – Misteriosi tesori belgi, e altre storie</title>
-      <link>https://www.ilpost.it/podcasts/morning/morning-weekend-misteriosi-tesori-belgi-e-altre-storie</link>
-      <guid isPermaLink="false">ilpost-morning-3661140</guid>
-      <pubDate>Sat, 22 Aug 2026 08:00:18 +0200</pubDate>
-      <description>– Come vivono i tantissimi minori stranieri non accompagnati a Ceuta (InfoMigrants)
-
-– Eurostar non avrà più il monopolio sul tunnel della Manica (The Guardian)
-
-– Di chi è questo tesoro belga? (El País)</description>
-      <itunes:summary>– Come vivono i tantissimi minori stranieri non accompagnati a Ceuta (InfoMigrants)
-
-– Eurostar non avrà più il monopolio sul tunnel della Manica (The Guardian)
-
-– Di chi è questo tesoro belga? (El País)</itunes:summary>
-      <itunes:author>Luca Misculin</itunes:author>
-      <itunes:duration>25:56</itunes:duration>
-      <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/08/21/1787344308-m_w_260823_v2_-14lufs.mp3" length="37335394" type="audio/mpeg" />
-      <itunes:image href="https://static-prod.cdnilpost.com/wp-content/uploads/2023/07/14/1689376026-1686345845-MW-500x500-1.jpeg" />
     </item>
   </channel>
 </rss>
