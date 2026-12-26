@@ -18,6 +18,26 @@
     </image>
     <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
     <item>
+      <title>Morning Weekend – Perché siamo ancora appesi a Harry Potter, e altre storie</title>
+      <link>http://www.ilpost.it/podcasts/morning/morning-weekend-perche-siamo-ancora-appesi-a-harry-potter-e-altre-storie</link>
+      <guid isPermaLink="false">ilpost-morning-3766564</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:07 +0100</pubDate>
+      <description>A Natale, regala l’abbonamento al Post: un anno con tutti i podcast, con tutte le newsletter e molti altri vantaggi. E arriva il giorno e all’ora che scegli tu. Regala il Post
+
+– Le case del Sud Europa sono anche le più fredde (Eurostat)
+
+– Questi cannoni da neve salveranno le stazioni sciistiche europee? (Guardian)</description>
+      <itunes:summary>A Natale, regala l’abbonamento al Post: un anno con tutti i podcast, con tutte le newsletter e molti altri vantaggi. E arriva il giorno e all’ora che scegli tu. Regala il Post
+
+– Le case del Sud Europa sono anche le più fredde (Eurostat)
+
+– Questi cannoni da neve salveranno le stazioni sciistiche europee? (Guardian)</itunes:summary>
+      <itunes:author>Luca Misculin</itunes:author>
+      <itunes:duration>21:34</itunes:duration>
+      <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/12/25/1798224637-morning_weekend_261226_-14lufs-1.mp3" length="20698173" type="audio/mpeg" />
+      <itunes:image href="https://static-prod.cdnilpost.com/wp-content/uploads/2026/10/24/1792833555-MW-500x500-1.jpg" />
+    </item>
+    <item>
       <title>Ep. 1355 – I corpi sacrificati e le altre storie di oggi</title>
       <link>http://www.ilpost.it/podcasts/morning/ep-1355-i-corpi-sacrificati-e-le-altre-storie-di-oggi</link>
       <guid isPermaLink="false">ilpost-morning-3765588</guid>
@@ -1400,26 +1420,6 @@ Ne parleremo in due dirette video sul Post e sul canale YouTube di Da Costa a Co
       <itunes:duration>25:25</itunes:duration>
       <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/08/31/1788156193-31agostomorning_mixdown.mp3" length="36644106" type="audio/mpeg" />
       <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
-    </item>
-    <item>
-      <title>Morning Weekend – L’Islanda e il Canada dentro all’Unione Europea, e altre storie</title>
-      <link>https://www.ilpost.it/podcasts/morning/morning-weekend-lislanda-e-il-canada-dentro-allunione-europea-e-altre-storie</link>
-      <guid isPermaLink="false">ilpost-morning-3665887</guid>
-      <pubDate>Sat, 29 Aug 2026 08:00:15 +0200</pubDate>
-      <description>– E se il Canada entrasse nell’UE? (New Yorker)
-
-– Lo “sciopero dei migranti” a Magdeburgo (Taz)
-
-– Lo spettacolo teatrale portoghese che finisce quasi sempre in rissa (Guardian)</description>
-      <itunes:summary>– E se il Canada entrasse nell’UE? (New Yorker)
-
-– Lo “sciopero dei migranti” a Magdeburgo (Taz)
-
-– Lo spettacolo teatrale portoghese che finisce quasi sempre in rissa (Guardian)</itunes:summary>
-      <itunes:author>Luca Misculin</itunes:author>
-      <itunes:duration>24:35</itunes:duration>
-      <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/08/29/1788018338-mw_260829_v2_-14LUFS.mp3" length="23593728" type="audio/mpeg" />
-      <itunes:image href="https://static-prod.cdnilpost.com/wp-content/uploads/2023/07/14/1689376026-1686345845-MW-500x500-1.jpeg" />
     </item>
   </channel>
 </rss>
