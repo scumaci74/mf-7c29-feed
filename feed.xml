@@ -18,8 +18,20 @@
     </image>
     <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
     <item>
+      <title>Ep. 1358 – Un’opera d’arte temporanea e le altre storie di oggi</title>
+      <link>https://www.ilpost.it/podcasts/morning/ep-1358-unopera-darte-temporanea-e-le-altre-storie-di-oggi</link>
+      <guid isPermaLink="false">ilpost-morning-3769165</guid>
+      <pubDate>Wed, 30 Dec 2026 08:07:29 +0100</pubDate>
+      <description>Oggi su Morning: la legge di bilancio per il 2027 è fatta per più di un terzo da misure temporanee; l’attacco degli Stati Uniti contro Cuba e le dichiarazioni di Trump sui microchip suonano come un via libera alla Cina nei confronti di Taiwan; un reportage racconta la vita sotterranea degli ucraini che vivono a Kherson; i video che hanno messo in imbarazzo l’azienda di moda Gucci attirano l’attenzione sui “very important client” dei marchi del lusso</description>
+      <itunes:summary>Oggi su Morning: la legge di bilancio per il 2027 è fatta per più di un terzo da misure temporanee; l’attacco degli Stati Uniti contro Cuba e le dichiarazioni di Trump sui microchip suonano come un via libera alla Cina nei confronti di Taiwan; un reportage racconta la vita sotterranea degli ucraini che vivono a Kherson; i video che hanno messo in imbarazzo l’azienda di moda Gucci attirano l’attenzione sui “very important client” dei marchi del lusso</itunes:summary>
+      <itunes:author>Nicola Ghittoni</itunes:author>
+      <itunes:duration>28:01</itunes:duration>
+      <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/12/30/1798614441-30dicembremorning_mixdown.mp3" length="40402604" type="audio/mpeg" />
+      <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
+    </item>
+    <item>
       <title>Ep. 1357 – Pignorare un paese a colpi di bombe e le altre storie di oggi</title>
-      <link>https://www.ilpost.it/podcasts/morning/ep-1357-pignorare-un-paese-a-colpi-di-bombe-e-le-altre-storie-di-oggi</link>
+      <link>http://www.ilpost.it/podcasts/morning/ep-1357-pignorare-un-paese-a-colpi-di-bombe-e-le-altre-storie-di-oggi</link>
       <guid isPermaLink="false">ilpost-morning-3768244</guid>
       <pubDate>Tue, 29 Dec 2026 08:10:02 +0100</pubDate>
       <description>Oggi su Morning: mostrando le foto di droni rudimentali è stato lo stesso Trump a dimostrare quanto pretestuoso sia stato l’attacco degli Stati Uniti contro Cuba; dietro alle bombe sull’Avana ci sono la politica interna statunitense, la concorrenza con la Cina e le riserve cubane di nichel e cobalto; l’impuntatura della Lega per non inviare armi all’Ucraina prima delle elezioni politiche è una battaglia farlocca e l’intervista a un ministro del governo Meloni lo spiega bene; un poeta e un filosofo affrontano il dilemma dei fan di Harry Potter che contestano le posizioni di J.K. Rowling sulle persone trans</description>
@@ -1407,18 +1419,6 @@ Ne parleremo in due dirette video sul Post e sul canale YouTube di Da Costa a Co
       <itunes:author>Nicola Ghittoni</itunes:author>
       <itunes:duration>23:41</itunes:duration>
       <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/09/03/1788416007-Ok3settembremorning_mixdown.mp3" length="34142483" type="audio/mpeg" />
-      <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
-    </item>
-    <item>
-      <title>Ep. 1275 – Rientrare a scuola sotto le bombe e le altre storie di oggi</title>
-      <link>https://www.ilpost.it/podcasts/morning/ep-1275-rientrare-a-scuola-sotto-le-bombe-e-le-altre-storie-di-oggi</link>
-      <guid isPermaLink="false">ilpost-morning-3668723</guid>
-      <pubDate>Wed, 02 Sep 2026 08:01:11 +0200</pubDate>
-      <description>Oggi su Morning: la Germania ha accusato la Russia di aver compiuto un attacco di “guerra ibrida” con i droni all’aeroporto di Lipsia; il ministro della Giustizia Nordio ha inviato gli ispettori per verificare l’operato della gip che ha scarcerato un uomo indagato per violenza sessuale nei confronti di una ragazza di 13 anni; il tennista Matteo Berrettini ha denunciato le minacce subite da parte di una rete di scommettitori; Italia e Spagna non sono gli unici governi europei ad aver sospeso il trattato di Schengen; lo strano caso del sottosegretario Morelli, il senatore che si è reinventato reporter per raccontare (a modo suo) la crisi di Ceuta</description>
-      <itunes:summary>Oggi su Morning: la Germania ha accusato la Russia di aver compiuto un attacco di “guerra ibrida” con i droni all’aeroporto di Lipsia; il ministro della Giustizia Nordio ha inviato gli ispettori per verificare l’operato della gip che ha scarcerato un uomo indagato per violenza sessuale nei confronti di una ragazza di 13 anni; il tennista Matteo Berrettini ha denunciato le minacce subite da parte di una rete di scommettitori; Italia e Spagna non sono gli unici governi europei ad aver sospeso il trattato di Schengen; lo strano caso del sottosegretario Morelli, il senatore che si è reinventato reporter per raccontare (a modo suo) la crisi di Ceuta</itunes:summary>
-      <itunes:author>Nicola Ghittoni</itunes:author>
-      <itunes:duration>28:07</itunes:duration>
-      <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/09/02/1788330348-Ok2settembremorning_mixdown.mp3" length="40534751" type="audio/mpeg" />
       <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
     </item>
   </channel>
