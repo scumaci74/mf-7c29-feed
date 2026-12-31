@@ -18,8 +18,20 @@
     </image>
     <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
     <item>
+      <title>Ep. 1359 – La prima sera di un nuovo anno e le altre storie di oggi</title>
+      <link>https://www.ilpost.it/podcasts/morning/ep-1359-la-prima-sera-di-un-nuovo-anno-e-le-altre-storie-di-oggi</link>
+      <guid isPermaLink="false">ilpost-morning-3770098</guid>
+      <pubDate>Thu, 31 Dec 2026 08:13:19 +0100</pubDate>
+      <description>Oggi su Morning: leggere i reportage da Cuba aiuta a capire che si può criticare il regime castrista senza usarlo come scusa per non condannare i bombardamenti di Trump; è stato prorogato per tutto il 2027 lo scudo penale per gli operatori sanitari, con il primo Consiglio dei ministri di gennaio dovrebbe diventare una misura strutturale; nel 2026 ci si avvia a registrare un nuovo record delle spese per il gioco d’azzardo; l’Italia ha presentato una candidatura al bando dell’Unione Europea per una gigafactory, ma non è quella su cui puntava il governo</description>
+      <itunes:summary>Oggi su Morning: leggere i reportage da Cuba aiuta a capire che si può criticare il regime castrista senza usarlo come scusa per non condannare i bombardamenti di Trump; è stato prorogato per tutto il 2027 lo scudo penale per gli operatori sanitari, con il primo Consiglio dei ministri di gennaio dovrebbe diventare una misura strutturale; nel 2026 ci si avvia a registrare un nuovo record delle spese per il gioco d’azzardo; l’Italia ha presentato una candidatura al bando dell’Unione Europea per una gigafactory, ma non è quella su cui puntava il governo</itunes:summary>
+      <itunes:author>Nicola Ghittoni</itunes:author>
+      <itunes:duration>26:13</itunes:duration>
+      <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/12/31/1798701194-31dicembremorning_mixdown.mp3" length="37793284" type="audio/mpeg" />
+      <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
+    </item>
+    <item>
       <title>Ep. 1358 – Un’opera d’arte temporanea e le altre storie di oggi</title>
-      <link>https://www.ilpost.it/podcasts/morning/ep-1358-unopera-darte-temporanea-e-le-altre-storie-di-oggi</link>
+      <link>http://www.ilpost.it/podcasts/morning/ep-1358-unopera-darte-temporanea-e-le-altre-storie-di-oggi</link>
       <guid isPermaLink="false">ilpost-morning-3769165</guid>
       <pubDate>Wed, 30 Dec 2026 08:07:29 +0100</pubDate>
       <description>Oggi su Morning: la legge di bilancio per il 2027 è fatta per più di un terzo da misure temporanee; l’attacco degli Stati Uniti contro Cuba e le dichiarazioni di Trump sui microchip suonano come un via libera alla Cina nei confronti di Taiwan; un reportage racconta la vita sotterranea degli ucraini che vivono a Kherson; i video che hanno messo in imbarazzo l’azienda di moda Gucci attirano l’attenzione sui “very important client” dei marchi del lusso</description>
@@ -1407,18 +1419,6 @@ Ne parleremo in due dirette video sul Post e sul canale YouTube di Da Costa a Co
       <itunes:author>Nicola Ghittoni</itunes:author>
       <itunes:duration>29:25</itunes:duration>
       <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/09/04/1788505606-Ok4settembremorning_mixdown.mp3" length="42401774" type="audio/mpeg" />
-      <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
-    </item>
-    <item>
-      <title>Ep. 1276 – La voragine del “dopo di noi” e le altre storie di oggi</title>
-      <link>https://www.ilpost.it/podcasts/morning/ep-1276-la-voragine-del-dopo-di-noi-e-le-altre-storie-di-oggi</link>
-      <guid isPermaLink="false">ilpost-morning-3669710</guid>
-      <pubDate>Thu, 03 Sep 2026 08:10:11 +0200</pubDate>
-      <description>Oggi su Morning: la Germania ha detto di aver identificato due uomini sospettati per l’attentato fallito all’aeroporto di Lipsia, uno sarebbe entrato con un visto ottenuto dall’ambasciata italiana in Bielorussia; il Veneto ha approvato una legge sul suicidio assistito, è la prima regione governata dal centrodestra a farlo; altro che svuota-carceri, nel mese di agosto i detenuti in Italia sono aumentati fino a superare quota 65mila, con un affollamento mai raggiunto prima; il ministero dell’Università e della Ricerca ha annunciato di aver raggiunto l’obiettivo del Pnrr sui nuovi posti letto per gli studenti fuori sede, ma quasi la metà è ancora solo in fase di progetto e resta il nodo dei prezzi</description>
-      <itunes:summary>Oggi su Morning: la Germania ha detto di aver identificato due uomini sospettati per l’attentato fallito all’aeroporto di Lipsia, uno sarebbe entrato con un visto ottenuto dall’ambasciata italiana in Bielorussia; il Veneto ha approvato una legge sul suicidio assistito, è la prima regione governata dal centrodestra a farlo; altro che svuota-carceri, nel mese di agosto i detenuti in Italia sono aumentati fino a superare quota 65mila, con un affollamento mai raggiunto prima; il ministero dell’Università e della Ricerca ha annunciato di aver raggiunto l’obiettivo del Pnrr sui nuovi posti letto per gli studenti fuori sede, ma quasi la metà è ancora solo in fase di progetto e resta il nodo dei prezzi</itunes:summary>
-      <itunes:author>Nicola Ghittoni</itunes:author>
-      <itunes:duration>23:41</itunes:duration>
-      <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/09/03/1788416007-Ok3settembremorning_mixdown.mp3" length="34142483" type="audio/mpeg" />
       <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
     </item>
   </channel>
