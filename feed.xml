@@ -18,6 +18,22 @@
     </image>
     <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
     <item>
+      <title>Morning Weekend – Il più ambizioso progetto ferroviario europeo, e altre storie</title>
+      <link>http://www.ilpost.it/podcasts/morning/morning-weekend-il-piu-ambizioso-progetto-ferroviario-europeo-e-altre-storie</link>
+      <guid isPermaLink="false">ilpost-morning-3770771</guid>
+      <pubDate>Sat, 02 Jan 2027 08:00:18 +0100</pubDate>
+      <description>– Perché la Rail Baltica è in una fase di stallo (Politico)
+
+– La tormentata storia della pala eolica di Kilbirnie (Guardian)</description>
+      <itunes:summary>– Perché la Rail Baltica è in una fase di stallo (Politico)
+
+– La tormentata storia della pala eolica di Kilbirnie (Guardian)</itunes:summary>
+      <itunes:author>Luca Misculin</itunes:author>
+      <itunes:duration>28:07</itunes:duration>
+      <enclosure url="https://www.ilpost.it/wp-content/uploads/2027/01/01/1798787989-m_w_270102_v1_-14lufs.mp3" length="40476662" type="audio/mpeg" />
+      <itunes:image href="https://static-prod.cdnilpost.com/wp-content/uploads/2026/10/24/1792833555-MW-500x500-1.jpg" />
+    </item>
+    <item>
       <title>Ep. 1359 – La prima sera di un nuovo anno e le altre storie di oggi</title>
       <link>http://www.ilpost.it/podcasts/morning/ep-1359-la-prima-sera-di-un-nuovo-anno-e-le-altre-storie-di-oggi</link>
       <guid isPermaLink="false">ilpost-morning-3770098</guid>
@@ -1408,18 +1424,6 @@ Ne parleremo in due dirette video sul Post e sul canale YouTube di Da Costa a Co
       <itunes:duration>25:08</itunes:duration>
       <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/09/04/1788537641-m_w_260905_v1_-14lufs.mp3" length="36201708" type="audio/mpeg" />
       <itunes:image href="https://static-prod.cdnilpost.com/wp-content/uploads/2023/07/14/1689376026-1686345845-MW-500x500-1.jpeg" />
-    </item>
-    <item>
-      <title>Ep. 1277 – Il primo giorno di scuola degli altri e le altre storie di oggi</title>
-      <link>https://www.ilpost.it/podcasts/morning/ep-1277-il-primo-giorno-di-scuola-degli-altri-e-le-altre-storie-di-oggi</link>
-      <guid isPermaLink="false">ilpost-morning-3670645</guid>
-      <pubDate>Fri, 04 Sep 2026 08:09:57 +0200</pubDate>
-      <description>Oggi su Morning: sembra esserci una nuova strategia dietro l’aumento degli attacchi russi su Kyiv; la procura militare ha avviato accertamenti preliminari per valutare se l’attività di alcuni appartenenti alle forze armate che militano in Futuro Nazionale sono compatibili con il loro giuramento e con la Costituzione; il partito di estrema destra tedesco AfD si presenta alle elezioni per governare la Sassonia-Anhalt con un programma di segregazione scolastica per persone disabili e migranti; dopo il nuovo rialzo del prezzo dei carburanti il governo si appresta a un’ulteriore proroga di 5 giorni dello sconto sulle accise del diesel; da oggi il governo Meloni è il più duraturo della storia della Repubblica</description>
-      <itunes:summary>Oggi su Morning: sembra esserci una nuova strategia dietro l’aumento degli attacchi russi su Kyiv; la procura militare ha avviato accertamenti preliminari per valutare se l’attività di alcuni appartenenti alle forze armate che militano in Futuro Nazionale sono compatibili con il loro giuramento e con la Costituzione; il partito di estrema destra tedesco AfD si presenta alle elezioni per governare la Sassonia-Anhalt con un programma di segregazione scolastica per persone disabili e migranti; dopo il nuovo rialzo del prezzo dei carburanti il governo si appresta a un’ulteriore proroga di 5 giorni dello sconto sulle accise del diesel; da oggi il governo Meloni è il più duraturo della storia della Repubblica</itunes:summary>
-      <itunes:author>Nicola Ghittoni</itunes:author>
-      <itunes:duration>29:25</itunes:duration>
-      <enclosure url="https://www.ilpost.it/wp-content/uploads/2026/09/04/1788505606-Ok4settembremorning_mixdown.mp3" length="42401774" type="audio/mpeg" />
-      <itunes:image href="https://www.ilpost.it/wp-content/uploads/2021/05/evening-1.png" />
     </item>
   </channel>
 </rss>
